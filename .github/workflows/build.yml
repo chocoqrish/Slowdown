@@ -24,3 +24,5 @@ jobs:
           name: Slowdown-Windows-x64-VST3
           path: build/Slowdown_artefacts/Release/VST3/Slowdown.vst3
           if-no-files-found: error
+
+# Trigger Windows build
